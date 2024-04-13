@@ -5,7 +5,6 @@ With lazy.nvim
 ```lua
 {
     "aryonal/gou.nvim",
-    -- dir = "~/src/aryonal/gou.nvim",
     dependencies = {
         "nvim-treesitter/nvim-treesitter",
     },
